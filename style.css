@@ -11,7 +11,7 @@
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--paper);color:var(--ink);font:400 1rem/1.6 B612,Verdana,sans-serif}
-h1,h2,h3,p,ul,pre{margin:0}
+h1,h2,h3,p,ul,dl,dd{margin:0}
 .nb{white-space:nowrap}
 a{color:var(--blue);text-decoration-thickness:1px;text-underline-offset:.22em}
 a:hover{text-decoration-thickness:2px}
@@ -36,6 +36,10 @@ a:hover{text-decoration-thickness:2px}
 .who{grid-column:2}
 .links{display:flex;flex-wrap:wrap;gap:.5rem 1.75rem;margin-top:1.75rem;padding:0;list-style:none}
 .links+.links{margin-top:.5rem}
+.mail{display:grid;gap:.3rem;margin-top:1.75rem}
+.mail div{display:grid;grid-template-columns:5.25rem minmax(0,1fr);column-gap:1rem}
+.mail dt{color:var(--soft)}
+.mail+.links{margin-top:.9rem}
 
 /* sections: name of the section, year, content */
 .part{display:grid;grid-template-columns:var(--label) minmax(0,1fr);gap:.75rem 1.5rem;padding-block:2.75rem}
@@ -68,9 +72,6 @@ a:hover{text-decoration-thickness:2px}
 .part .abstract{max-width:44rem}
 .btn{font-weight:700;line-height:1;color:var(--paper);background:var(--ink);padding:.8rem 1.1rem;text-decoration:none}
 .btn:hover{background:var(--blue)}
-pre{overflow-x:auto;font:400 .875rem/1.6 ui-monospace,Menlo,Consolas,"DejaVu Sans Mono",monospace;tab-size:2}
-.plain{font:inherit;color:var(--blue);background:none;border:0;padding:0;margin-top:1rem;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.22em;cursor:pointer}
-.plain:hover{text-decoration-thickness:2px}
 
 @media (max-width:56rem){
   .top .sheet{padding-block:12.25rem 2.75rem}
