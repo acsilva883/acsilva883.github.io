@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Efficient Money Laundering Detection through Graph-Based Prioritization</title>
+<meta name="description" content="ICEIS 2026 paper by André da Costa Silva and Paulo André Lima de Castro. Full text in PDF.">
+<link rel="canonical" href="https://acsilva883.github.io/papers/iceis2026.html">
+<meta name="citation_title" content="Efficient Money Laundering Detection through Graph-Based Prioritization">
+<meta name="citation_author" content="André da Costa Silva">
+<meta name="citation_author" content="Paulo André Lima de Castro">
+<meta name="citation_publication_date" content="2026/05/22">
+<meta name="citation_conference_title" content="Proceedings of the 28th International Conference on Enterprise Information Systems (ICEIS 2026)">
+<meta name="citation_volume" content="1">
+<meta name="citation_firstpage" content="662">
+<meta name="citation_lastpage" content="672">
+<meta name="citation_isbn" content="978-989-758-834-1">
+<meta name="citation_issn" content="2184-4992">
+<meta name="citation_doi" content="10.5220/0014832100004018">
+<meta name="citation_publisher" content="SciTePress">
+<meta name="citation_language" content="en">
+<meta name="citation_pdf_url" content="https://acsilva883.github.io/papers/iceis2026.pdf">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Efficient Money Laundering Detection through Graph-Based Prioritization">
+<meta property="og:description" content="Best Paper Award at ICEIS 2026. André da Costa Silva and Paulo André Lima de Castro.">
+<meta property="og:url" content="https://acsilva883.github.io/papers/iceis2026.html">
+<meta property="og:image" content="https://acsilva883.github.io/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<main class="sheet paper">
+<a class="home" href="../">André da Costa Silva</a>
+<h1>Efficient Money Laundering Detection through <span class="nb">Graph-Based</span> Prioritization</h1>
+<p class="by">André da Costa Silva, Paulo André Lima de Castro</p>
+<p class="venue">Proceedings of the 28th International Conference on Enterprise Information Systems (ICEIS&nbsp;2026), Volume&nbsp;1, pages&nbsp;662–672, SciTePress</p>
+<p class="award">Best Paper Award</p>
+<p class="acts"><a class="btn" href="iceis2026.pdf">Read the PDF</a><a href="https://doi.org/10.5220/0014832100004018">Publisher page</a></p>
+<section class="part">
+<h2>Abstract</h2>
+<div><p id="abstract" class="abstract">Anti-money laundering (AML) transaction monitoring must prioritize a small fraction of high-volume transfers for investigation under strict capacity constraints. Standard threshold metrics (e.g., AUC, F1) do not reflect this setting. We propose a two-stage pipeline that (i) learns a transaction-level risk ranking over a directed transactional multigraph using a graph neural network (GNN) encoder with an edge decoder and (ii) transforms the inspected top-k% prefix into investigable cases by extracting weakly connected components and adding controlled contextual evidence via subgraph induction. We evaluate four GNN encoders on out-of-time AMLSim splits at two scales (AML100k and AML1M) with budget-aware metrics (Recall@k% and inspections-per-illicit-transaction) and case-level metrics (case coverage, induced-context purity, and intra-case completeness, CR@k) to quantify the trade-off between evidence recovery and contextual noise. Among the evaluated GNN encoders, GraphSAGE achieves Recall@1% = 0.877 on AML100k and 0.870 on AML1M, requiring 7.94 inspections per illicit transaction at k=1%, while sustaining approximately 0.74 million edges/s on AML1M. Results show rapid saturation beyond the first percentiles and an explicit coverage–purity trade-off as k increases, supporting budget-aware tuning for operational AML decision support.</p></div>
+</section>
+<section class="part">
+<h2>Keywords</h2>
+<p>Anti-Money Laundering, Graph Neural Networks, Decision Support Systems, Industrial Applications of Artificial Intelligence</p>
+</section>
+<section class="part">
+<h2>BibTeX</h2>
+<div><pre id="bib">@inproceedings{silva2026iceis,
+  author    = {Silva, Andr{\'e} da Costa and Castro, Paulo Andr{\'e} Lima de},
+  title     = {Efficient Money Laundering Detection through Graph-Based Prioritization},
+  booktitle = {Proceedings of the 28th International Conference on
+               Enterprise Information Systems (ICEIS 2026)},
+  volume    = {1},
+  pages     = {662--672},
+  year      = {2026},
+  publisher = {SciTePress},
+  isbn      = {978-989-758-834-1},
+  issn      = {2184-4992},
+  doi       = {10.5220/0014832100004018}
+}</pre>
+<button class="plain" id="copy" type="button">Copy BibTeX</button></div>
+</section>
+<section class="part">
+<h2>License</h2>
+<p>Author version, shared under <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a>.</p>
+</section>
+</main>
+<script>
+(function () {
+  var b = document.getElementById('copy');
+  if (!navigator.clipboard) { b.hidden = true; return; }
+  b.addEventListener('click', function () {
+    navigator.clipboard.writeText(document.getElementById('bib').textContent).then(function () {
+      b.textContent = 'BibTeX copied';
+      setTimeout(function () { b.textContent = 'Copy BibTeX'; }, 2000);
+    });
+  });
+})();
+</script>
+</body>
+</html>
